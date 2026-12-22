@@ -1,0 +1,6 @@
+{
+  "name": "ArcoOS",
+  "description": "Sistema operacional simulado no navegador com inicialização animada, janelas, explorador de arquivos, notas, Prompt de Comando, Arco Chrome com gerenciador de downloads, ArcoOS Store e a assistente IA Sunset.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
